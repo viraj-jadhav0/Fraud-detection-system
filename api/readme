@@ -1,0 +1,39 @@
+# Fraud Detection System 🚀
+
+## Overview
+This project is an AI-based fraud detection system that predicts whether a transaction is fraudulent or not.
+
+## Tech Stack
+- Machine Learning: Random Forest
+- Backend: Flask
+- Frontend: Next.js
+- Data Handling: Pandas, NumPy
+
+## Features
+- Detect fraudulent transactions
+- Handles imbalanced data using SMOTE
+- REST API for predictions
+- Interactive frontend UI
+
+## How it works
+1. User enters transaction amount
+2. Frontend sends request to Flask API
+3. API processes input and runs ML model
+4. Model returns prediction (Fraud / Safe)
+
+## Run Locally
+
+### Backend
+```bash
+cd api
+python api.py
+
+### FRONTEND
+
+Frontend
+cd frontend
+npm install
+npm run dev
+
+
+-----------PROJECT IS MADE BY VIRAJ JADHAV -------------
